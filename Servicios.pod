@@ -19,6 +19,6 @@ C<{
 C<../fe/documents/{id}>
 
 
-=head3 GET: búsqueda por type ó name (offset y limit para paginar) 
+=head3 GET: busqueda por type ó name (offset y limit para paginar) 
 C<../fe/documents?type=remito>
 
