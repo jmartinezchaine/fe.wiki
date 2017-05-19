@@ -1,24 +1,24 @@
-Servicios disponibles:
+=head2 Servicios disponibles:
 
-GET: Validar que el servicio esta activo.
-../fe/health_check
+=head3 GET: Validar que el servicio esta activo.
 
-POST: Agregar un documento
-../fe/documents
+C<../fe/health_check>
+
+=head3 POST: Agregar un documento
+C<../fe/documents>
 
 BODY:
-{
-	"name": "Pable",
+C<{
+	"name": "Pablo",
 	"type": "remito",
 	"id": "112255",
 	"description": "Devolución."
-}
+}>
 
-GET: consultar por ID
-../fe/documents/{id}
+=head3 GET: consultar por ID
+C<../fe/documents/{id}>
 
 
-GET: búsqueda por type ó name (offset y limit para paginar) 
-../fe/documents?type=remito 
-
+=head3 GET: búsqueda por type ó name (offset y limit para paginar) 
+C<../fe/documents?type=remito>
 
