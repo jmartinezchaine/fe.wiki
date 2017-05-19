@@ -12,7 +12,7 @@ C<{
 	"name": "Pablo",
 	"type": "remito",
 	"id": "112255",
-	"description": "Devolución."
+	"description": "Devolucion."
 }>
 
 =head3 GET: consultar por ID
