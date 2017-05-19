@@ -1,0 +1,24 @@
+Servicios disponibles:
+
+GET: Validar que el servicio esta activo.
+../fe/health_check
+
+POST: Agregar un documento
+../fe/documents
+
+BODY:
+{
+	"name": "Pable",
+	"type": "remito",
+	"id": "112255",
+	"description": "Devolución."
+}
+
+GET: consultar por ID
+../fe/documents/{id}
+
+
+GET: búsqueda por type ó name (offset y limit para paginar) 
+../fe/documents?type=remito 
+
+
